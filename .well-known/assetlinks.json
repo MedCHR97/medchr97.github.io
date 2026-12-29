@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.medchr.palettesnap",
+      "sha256_cert_fingerprints": [
+        "9C:FD:2F:F3:AF:21:9A:FF:5E:4B:67:10:16:09:D7:0D:76:3F:75:21:D7:03:47:60:0D:86:BA:1B:F8:5E:C6:75",
+        "94:7F:EB:87:99:6B:16:DD:F8:68:CA:2B:07:95:B3:B4:33:5A:47:49:73:FA:21:E4:FA:7B:AF:72:F0:EB:59:FB"
+      ]
+    }
+  }
+]
